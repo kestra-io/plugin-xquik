@@ -58,7 +58,7 @@ dependencies {
     compileOnly group: "io.kestra", name: "script", version: kestraVersion
 
     // xquik
-    implementation(group: "com.xquik.api", name: "x-twitter-scraper-java", version: "0.10.3", kestraProvidedJackson)
+    implementation(group: "com.xquik.api", name: "x-twitter-scraper-java", version: "0.11.0", kestraProvidedJackson)
 }
 
 
